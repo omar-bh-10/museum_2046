@@ -15,5 +15,8 @@
     "@museum/shared": "*",
     "fastify": "^5.6.0",
     "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.6"
   }
 }
