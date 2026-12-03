@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🏛️ Museum 2046 : Les réussites de l'Humanité
 [![CI](https://github.com/omar-bh-10/museum_2046/actions/workflows/ci.yml/badge.svg)](https://github.com/omar-bh-10/museum_2046/actions/workflows/ci.yml)
 
@@ -97,3 +98,6 @@ Pas d'authentification (le « jury » est simulé), SQLite mono-instance, assist
 | **Madigbe Fofana** | Données, explicabilité et pitch (contenu, scénario de démo, documentation) | BGH |
 
 Code sous licence libre (_MIT à confirmer_). Illustrations : kit Brandak « Nuit de l'Info · Défi kit ». Icônes Lucide (ISC). Polices Manrope et Geist Mono (OFL).
+=======
+# museum_2046
+>>>>>>> 5392341e94b03464d459d571888bbd220986558b
