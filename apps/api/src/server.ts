@@ -93,6 +93,7 @@ export function buildServer(options: { logger?: boolean; services?: Services } =
     );
   }
   console.log('WEB_DIST =', WEB_DIST);
+  console.log('WEB_DIST exists =', existsSync(WEB_DIST));
   console.log('API routes loaded');
 
   return app;
