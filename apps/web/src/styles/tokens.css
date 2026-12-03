@@ -1,0 +1,45 @@
+/*
+ * Design tokens — kit Brandak « Nuit de l'Info 2026 »
+ * Bleu nuit + blanc + touche dorée (la lune), Manrope + Geist Mono, formes très arrondies.
+ */
+@theme {
+  /* Couleurs */
+  --color-navy-950: #0b1430;
+  --color-navy-900: #0f1a3d;
+  --color-navy: #152552;        /* couleur principale (boutons, tuiles, titres) */
+  --color-navy-700: #24345c;
+  --color-navy-500: #4a5a85;
+  --color-blue: #1e42a8;        /* accent interactif (liens, badges, focus) */
+  --color-blue-50: #eaf0ff;
+  --color-gold: #eac030;        /* accent décoratif (étoiles ✦, lune) — jamais pour du texte sur blanc */
+  --color-gold-50: #fdf6dc;
+  --color-canvas: #f7f8fc;      /* fond de page */
+  --color-surface: #ffffff;
+  --color-line: #dde2ec;
+  --color-muted: #5b6478;       /* texte secondaire (contraste AA sur canvas) */
+  --color-success: #1f7a52;
+  --color-danger: #b42335;
+
+  /* Typographie */
+  --font-sans: 'Manrope Variable', 'Manrope', system-ui, sans-serif;
+  --font-display: 'Manrope Variable', 'Manrope', system-ui, sans-serif;
+  --font-mono: 'Geist Mono', ui-monospace, monospace;
+
+  /* Formes & ombres */
+  --radius-4xl: 2rem;
+  --shadow-soft: 0 1px 2px rgb(21 37 82 / 0.04), 0 12px 32px -12px rgb(21 37 82 / 0.18);
+  --shadow-lift: 0 2px 4px rgb(21 37 82 / 0.06), 0 24px 48px -16px rgb(21 37 82 / 0.28);
+
+  /* Animations */
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-twinkle: twinkle 3s ease-in-out infinite;
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+  @keyframes twinkle {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.4; transform: scale(0.8); }
+  }
+}

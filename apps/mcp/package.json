@@ -1,0 +1,16 @@
+{
+  "name": "@museum/mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@museum/core": "*",
+    "@museum/shared": "*",
+    "zod": "^4.6.7"
+  }
+}

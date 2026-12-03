@@ -1,0 +1,26 @@
+# Dépendances : ne JAMAIS les committer (binaires spécifiques à chaque OS)
+node_modules/
+
+# Builds et rapports
+dist/
+coverage/
+*.tsbuildinfo
+
+# Base SQLite locale (régénérée par `npm run seed`)
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# Environnement
+.env
+.env.*
+!.env.example
+
+# OS / éditeurs
+.DS_Store
+__MACOSX/
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/

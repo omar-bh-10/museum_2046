@@ -1,0 +1,86 @@
+@import 'tailwindcss';
+@import './tokens.css';
+
+/* Polices auto-hébergées (public/fonts, sous-ensemble latin, OFL) */
+@font-face {
+  font-family: 'Manrope Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 800;
+  src: url('/fonts/manrope-latin-wght.woff2') format('woff2-variations');
+}
+@font-face {
+  font-family: 'Geist Mono';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url('/fonts/geist-mono-latin-400.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Geist Mono';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+  src: url('/fonts/geist-mono-latin-500.woff2') format('woff2');
+}
+
+@layer base {
+  html {
+    background: var(--color-canvas);
+    color: var(--color-navy);
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-sans antialiased;
+    min-height: 100svh;
+  }
+  h1, h2, h3 {
+    @apply font-display tracking-tight;
+    text-wrap: balance;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-blue);
+    outline-offset: 3px;
+    border-radius: 0.75rem;
+  }
+  ::selection {
+    background: var(--color-gold-50);
+  }
+}
+
+/* ---- Composants maison (pilules et cartes du kit Brandak) ---- */
+@utility btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-navy px-7 py-3.5 font-semibold text-white shadow-soft transition;
+  &:hover { @apply bg-navy-700 shadow-lift; }
+  &:active { transform: translateY(1px); }
+  &:disabled { @apply cursor-not-allowed opacity-50 shadow-none; }
+}
+
+@utility btn-ghost {
+  @apply inline-flex items-center justify-center gap-2 rounded-full border border-navy/15 bg-white px-7 py-3.5 font-semibold text-navy transition;
+  &:hover { @apply border-navy/40; }
+  &:disabled { @apply cursor-not-allowed opacity-50; }
+}
+
+@utility card {
+  @apply rounded-4xl border border-line bg-surface shadow-soft;
+}
+
+@utility eyebrow {
+  @apply font-mono text-xs font-medium uppercase tracking-[0.2em] text-blue;
+}
+
+/* Grille de points du kit Brandak */
+@utility bg-dots {
+  background-image: radial-gradient(rgb(21 37 82 / 0.14) 1.5px, transparent 1.5px);
+  background-size: 22px 22px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

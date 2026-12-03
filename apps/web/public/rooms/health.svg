@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="Salle Santé">
+  <rect width="480" height="300" fill="#F4F6FB"/>
+  <g fill="#E3E8F3"><path d="M110 90c50-60 190-50 230 10s20 160-50 180-170 0-200-60-30-80 20-130z" transform="translate(20 -10)"/></g>
+  <g fill="#C9D0E0"><circle cx="40" cy="40" r="2.5"/><circle cx="40" cy="54" r="2.5"/><circle cx="40" cy="68" r="2.5"/><circle cx="54" cy="40" r="2.5"/><circle cx="54" cy="54" r="2.5"/><circle cx="54" cy="68" r="2.5"/><circle cx="68" cy="40" r="2.5"/><circle cx="68" cy="54" r="2.5"/><circle cx="68" cy="68" r="2.5"/><circle cx="82" cy="40" r="2.5"/><circle cx="82" cy="54" r="2.5"/><circle cx="82" cy="68" r="2.5"/><circle cx="96" cy="40" r="2.5"/><circle cx="96" cy="54" r="2.5"/><circle cx="96" cy="68" r="2.5"/></g>
+  <rect x="180" y="90" width="120" height="120" rx="30" fill="#152552"/>
+  <g transform="translate(204 114) scale(3)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/><path d="M3.22 13H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"/></g>
+  <path d="M352 82l6 16 16 6-16 6-6 16-6-16-16-6 16-6z" fill="#EAC030"/>
+  <path d="M120 206l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#152552"/>
+  <path d="M396 196l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#1E42A8"/>
+  <rect x="300" y="196" width="96" height="40" rx="20" fill="#FFFFFF"/>
+  <circle cx="322" cy="216" r="9" fill="#1E42A8"/><rect x="338" y="211" width="46" height="10" rx="5" fill="#C9D0E0"/>
+</svg>
