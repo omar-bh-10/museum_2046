@@ -92,6 +92,8 @@ export function buildServer(options: { logger?: boolean; services?: Services } =
         : reply.sendFile('index.html'),
     );
   }
+  console.log('WEB_DIST =', WEB_DIST);
+  console.log('API routes loaded');
 
   return app;
 }

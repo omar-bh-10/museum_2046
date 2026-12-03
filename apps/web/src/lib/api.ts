@@ -1,7 +1,8 @@
 import type { Correction, DecisionEntry, Exhibit, Explanation } from '@museum/shared';
-
+const API_URL = 'https://museum-2046-2een.onrender.com';
 async function request<T>(url: string, init?: RequestInit): Promise<T> {
-  const res = await fetch(url, {
+
+  const res = await fetch(`${API_URL}${url}`, {
     ...init,
     headers: init?.body ? { 'Content-Type': 'application/json', ...init.headers } : init?.headers,
   });
