@@ -1,15 +1,19 @@
 import type { Correction, DecisionEntry, Exhibit, Explanation } from '@museum/shared';
 const API_URL = 'https://museum-2046-2een.onrender.com';
-async function request<T>(url: string, init?: RequestInit): Promise<T> {
 
+async function request<T>(url: string, init?: RequestInit): Promise<T> {
   const res = await fetch(`${API_URL}${url}`, {
     ...init,
-    headers: init?.body ? { 'Content-Type': 'application/json', ...init.headers } : init?.headers,
+    headers: init?.body
+      ? { 'Content-Type': 'application/json', ...init.headers }
+      : init?.headers,
   });
+
   if (!res.ok) {
     const body = (await res.json().catch(() => ({}))) as { error?: string };
     throw new Error(body.error ?? `Erreur ${res.status}`);
   }
+
   return res.json() as Promise<T>;
 }
 
